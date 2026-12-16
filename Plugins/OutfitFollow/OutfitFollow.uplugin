@@ -1,0 +1,23 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Outfit Follow",
+	"Description": "Makes outfit skeletal meshes follow a character's body (leader pose), in the editor, Sequencer and at runtime.",
+	"Category": "Animation",
+	"CreatedBy": "",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"EngineVersion": "5.7.0",
+	"CanContainContent": false,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "OutfitFollow",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
